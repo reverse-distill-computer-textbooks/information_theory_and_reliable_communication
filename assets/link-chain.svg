@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 134" role="img" aria-labelledby="title desc">
+<title id="title">Compression, redundancy, noise, and reconstruction</title>
+<desc id="desc">Source encoder, channel encoder, noisy channel, decoder, in that order.</desc>
+<defs><marker id="arr" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3" viewBox="0 0 7 6"><path d="M0 0L7 3L0 6z" fill="#253b68"/></marker></defs>
+<rect width="700" height="134" rx="12" fill="#f1f6fc"/>
+<g stroke="#253b68" fill="#ffffff" stroke-width="2">
+<rect x="25" y="46" width="140" height="48" rx="6"/><rect x="195" y="46" width="140" height="48" rx="6"/>
+<rect x="365" y="46" width="140" height="48" rx="6"/><rect x="535" y="46" width="140" height="48" rx="6"/>
+</g>
+<g fill="none" stroke="#253b68" stroke-width="2" marker-end="url(#arr)">
+<path d="M165 70h27"/><path d="M335 70h27"/><path d="M505 70h27"/><path d="M435 25v18"/>
+</g>
+<g fill="#14254a" font-size="14" text-anchor="middle" font-family="sans-serif">
+<text x="95" y="75">Source encoder</text><text x="265" y="75">Channel encoder</text><text x="435" y="75">Channel</text><text x="605" y="75">Decoder</text>
+<text x="435" y="21">noise</text><text x="95" y="119">compress</text><text x="265" y="119">add structure</text><text x="605" y="119">reconstruct</text>
+</g>
+</svg>

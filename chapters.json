@@ -1,0 +1,57 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Source, channel, and communication model",
+    "part": "Source descriptions"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Measuring information in an observation",
+    "part": "Source descriptions"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Encoding a discrete source",
+    "part": "Source descriptions"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Discrete channels and capacity",
+    "part": "Noisy channels and codes"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Reliable coding over noisy channels",
+    "part": "Noisy channels and codes"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Constructing codes and choosing decoders",
+    "part": "Noisy channels and codes"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Discrete-time channels and signal budgets",
+    "part": "Signals and fidelity"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Channel models for waveforms",
+    "part": "Signals and fidelity"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Compression under a distortion budget",
+    "part": "Signals and fidelity"
+  },
+  {
+    "file": "chapters/review.md",
+    "title": "Review and terminology",
+    "part": "Practice"
+  }
+]
